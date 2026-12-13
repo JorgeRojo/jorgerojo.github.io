@@ -1,0 +1,19 @@
+# Esta vez voy un paso por delante 🤣
+
+> URL canónica: https://www.jorgerojo.com/blog/dos-pasitos-por-delante
+> Fecha: 13 dic 2026
+> Tags: 
+> Resumen: Media industria asegura que la AGI ya está aquí y la otra media espera nuestro Chernóbil de la IA. A mí acaban de regalarme el manual para empezar de cero.
+
+Estos días dicen que la AGI ya está aquí y que en cuatro días sobramos todos. Otros, con Geoffrey Hinton a la cabeza, avisan de que nuestro "Chernóbil de la IA" está a la vuelta de la esquina y nos puede dejar sin red eléctrica ni bancos durante una semana.
+
+Justo en este preciso momento, me han regalado *The Book: La guía definitiva para reconstruir la civilización*. Tengo que agradecerle a <a href="https://www.mariarey.me/" class="normal-case" target="_blank" rel="noopener noreferrer">María Rey</a> una puntería impecable.
+
+Así que mientras todo el mundo anda nervioso discutiendo benchmarks o afinando prompts para no quedarse atrás, yo ya tengo cubiertos los dos escenarios. Si las máquinas nos quitan el teclado, toca reconvertirse. Si nos apagan la nube y toca empezar de cero, ya voy por el capítulo de ladrillos y cemento.
+
+![Páginas de Ladrillos y Cemento de The Book](/images/posts/dos-pasitos-por-delante-interior.webp)
+
+Mal no está. Si el mundo sigue girando, me queda un libro precioso en la estantería. Si mañana se va todo a pique, nos vemos en la cantera.
+
+> ### Principio: Diversificar el stack a tiempo
+> Entender la IA está muy bien. Tener a mano cómo hacer cemento por si se apaga todo, tampoco estorba.
